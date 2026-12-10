@@ -1,0 +1,47 @@
+{
+  "protocol": "user frame; same machines/refs/poses; linear pose-domain regressors refit",
+  "methods": {
+    "g": {
+      "e_theta": 0.09121147254519059,
+      "e_t": 4.621908683697381,
+      "err": 0.48001422285559137,
+      "note": "G_user = T(G_core)"
+    },
+    "ours": {
+      "e_theta": 0.013569731433262672,
+      "e_t": 0.14129165178452055,
+      "err": 0.020481767307385098,
+      "note": "AG2 refit in user frame"
+    },
+    "affine_user": {
+      "e_theta": 0.014917440551749752,
+      "e_t": 0.15657931101076622,
+      "err": 0.022878403344686882,
+      "note": "affine refit in user frame"
+    },
+    "svr_user": {
+      "e_theta": 0.03506480624089318,
+      "e_t": 0.20654545922186968,
+      "err": 0.04244642600095254,
+      "note": "SVR refit in user frame"
+    },
+    "tl_all": {
+      "e_theta": 0.031078810922398524,
+      "e_t": 0.3785130275955882,
+      "err": 0.05188961802843466,
+      "note": "core-trained, converted"
+    },
+    "tl_last": {
+      "e_theta": 0.047227419765542074,
+      "e_t": 0.49583738445162495,
+      "err": 0.07480523730333305,
+      "note": "core-trained, converted"
+    },
+    "dev": {
+      "e_theta": 0.018107972697508013,
+      "e_t": 0.18044614432669495,
+      "err": 0.026853484351645612,
+      "note": "core-trained, converted"
+    }
+  }
+}

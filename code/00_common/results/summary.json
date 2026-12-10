@@ -1,0 +1,65 @@
+[
+  {
+    "folder": "07_ours",
+    "file": "nominal_net.json",
+    "label": "名义网络 G（Ours 的基础网络）",
+    "ours": false,
+    "status": "missing"
+  },
+  {
+    "folder": "06_GeometricFK2022",
+    "file": "geometric_fk.json",
+    "label": "Geometric-FK（Yang 2022）",
+    "ours": false,
+    "status": "missing"
+  },
+  {
+    "folder": "08_KELM2023",
+    "file": "kelm.json",
+    "label": "KELM（Ma 2023）",
+    "ours": false,
+    "status": "missing"
+  },
+  {
+    "folder": "05_GraphConv2024",
+    "file": "graphconv.json",
+    "label": "GraphConvTransformer（Zhu 2024）",
+    "ours": false,
+    "status": "missing"
+  },
+  {
+    "folder": "02_Tao2025_dqnn_arma",
+    "file": "dqn_arma.json",
+    "label": "DQNN-ARMA（Tao 2025）",
+    "ours": false,
+    "status": "missing"
+  },
+  {
+    "folder": "03_Hu2025_rnsa_ec",
+    "file": "rnsa.json",
+    "label": "RNSA-EC（Hu 2025）",
+    "ours": false,
+    "status": "missing"
+  },
+  {
+    "folder": "04_Xiang2026_cde_opl",
+    "file": "cde_opl.json",
+    "label": "CDE-OpL（Xiang 2026）",
+    "ours": false,
+    "status": "missing"
+  },
+  {
+    "folder": "07_ours",
+    "file": "ours_nn.json",
+    "label": "Ours（残差适配）",
+    "ours": true,
+    "status": "missing"
+  },
+  {
+    "folder": "07_ours",
+    "file": "ours_calibration.json",
+    "label": "Ours（几何标定）",
+    "ours": true,
+    "status": "missing"
+  }
+]

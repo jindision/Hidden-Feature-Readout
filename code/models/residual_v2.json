@@ -1,0 +1,37 @@
+{
+  "adapted": false,
+  "params": {
+    "R": 710.1,
+    "r": 225.4,
+    "D": 180.0,
+    "d": 135.0,
+    "Upper2gd": 748.6,
+    "Upper_Radis": 217.0,
+    "Lower2bt": 64.5,
+    "Upper2ht": 70.5,
+    "H_iron": 0.0,
+    "Cen_X": 0.0,
+    "Cen_Y": 0.0
+  },
+  "sizes": [
+    12,
+    32,
+    32,
+    6
+  ],
+  "seed": 20261115,
+  "strategy": "output_only",
+  "train_config": {
+    "n_machines": 20,
+    "poses_per_machine": 600,
+    "tol_scale": 0.01,
+    "epochs": 300,
+    "batch": 512,
+    "lr": 0.002,
+    "patience": 40,
+    "seed": 20261115,
+    "best_epoch": 19,
+    "best_val_mse": 1.0004826822563921,
+    "epochs_run": 60
+  }
+}
